@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Abyss Echo</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_refresh_status">Refresh status</string>
+    <string name="cd_voice_mic">Toggle voice interaction session</string>
+    <string name="offline_ai_message">Your internet connection is off. Please turn on mobile data or Wi-Fi to use AI.</string>
+</resources>

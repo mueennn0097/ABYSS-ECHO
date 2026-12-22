@@ -1,0 +1,6 @@
+{
+  "name": "Abyss Echo",
+  "description": "Abyss Echo — a voice that answers from the deep. Hands-free Android AI companion featuring on-device wake-word detection, instant phone controls, Bluetooth audio routing, Abyss Cloud AI with App Check, strict offline gating, and encrypted local memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
